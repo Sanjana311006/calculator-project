@@ -10,6 +10,9 @@ while(1):
         print("Exiting from Calculator....")
         break
     else:
+        if(choice>5):
+            print("Invalid choice!Please try again")
+        else:
      a=int(input("Enter first number:"))
      b=int(input("Enter second number:"))
     if(choice=="1"):
@@ -26,9 +29,6 @@ while(1):
                         print("Result:"+str(a/b))
                     else:
                         print("Cannot Divide By Zero!!")
-                else:
-                    if(choice>5):
-                        print("Invalid choice!Please try again")
 
                  
               
